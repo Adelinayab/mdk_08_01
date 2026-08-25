@@ -1,0 +1,26 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.text {
+    font-size: 50px;
+    font-weight: bold;
+    color: rgb(255, 0, 115);
+    cursor: pointer;
+}
+
+.text:hover {
+    animation: blink 1s ease-in-out forwards;
+}
+@keyframes blink {
+    0%   { opacity: 1; }
+    25%  { opacity: 0; }
+    50%  { opacity: 1; }
+    75%  { opacity: 0; }
+    100% { opacity: 1; }
+}

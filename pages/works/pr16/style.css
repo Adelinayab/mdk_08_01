@@ -1,0 +1,197 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5faf5;
+    color: #1a3a1a;
+}
+
+.nav {
+    background: white;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 15px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #1e4a1f;
+    font-weight: bold;
+}
+
+.hero {
+    height: 450px;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.3)), url('img/лес\ .webp');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-text {
+    color: white;
+}
+
+.hero-text h1 {
+    font-size: 4rem;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #2d6a2f;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 40px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.container .cards,
+.container .contact-wrap,
+.container .about-wrap {
+    text-align: left;
+}
+
+.section {
+    padding: 50px 0;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2rem;
+    color: #1e4a1f;
+    margin-bottom: 30px;
+    padding-bottom: 8px;
+    display: inline-block;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    width: 220px;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 12px 0 6px;
+    color: #1e4a1f;
+}
+
+.price {
+    font-weight: bold;
+    color: #2d6a2f;
+    margin-top: 8px;
+}
+
+.about-section {
+    background: url('img/лес 2.webp');
+    background-size: cover;
+    position: relative;
+    padding: 50px 0;
+}
+
+.about-wrap {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 35px 40px;
+    border-radius: 28px;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.contact-wrap {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.contact-info {
+    flex: 1;
+}
+
+.contact-form {
+    flex: 1;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px 15px;
+    margin-bottom: 12px;
+    border: 1px solid #cde2ca;
+    border-radius: 30px;
+}
+
+.contact-form button {
+    width: 100%;
+}
+
+.footer {
+    background: #172715;
+    color: #d4ecd2;
+    padding: 30px 0;
+    text-align: center;
+}
+
+@media (max-width: 1024px) {
+    .container {
+        max-width: 800px;
+    }
+    .card {
+        width: 180px;
+    }
+    .hero-text h1 {
+        font-size: 3.5rem;
+    }
+}
+
+@media (min-width: 1920px) {
+    .container {
+        max-width: 1200px;
+    }
+    .hero {
+        height: 550px;
+    }
+    .card {
+        width: 260px;
+    }
+}

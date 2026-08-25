@@ -1,0 +1,132 @@
+** {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+body {
+    background-color: #ffe4ec;
+}
+header {
+    background-color: #f9acb5;
+    padding: 15px 20px;
+}
+header nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 40px;
+}
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 25px;
+}
+main.content {
+    display: flex;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    gap: 40px;
+}
+main.content .main {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+main.content section {
+    background-color: #fff5f8;
+    padding: 25px;
+    border-radius: 15px;
+}
+main.content section h1 {
+    font-family: 'Arial Black', Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    color: #c97b9c;
+    margin-bottom: 15px;
+}
+main.content section h2 {
+    font-size: 22px;
+    color: #c97b9c;
+    margin-bottom: 15px;
+}
+main.content section h4 {
+    font-size: 18px;
+    color: #c97b9c;
+    margin-bottom: 10px;
+}
+main.content section p {
+    color: #666;
+    line-height: 1.6;
+}
+main.content article {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 15px;
+}
+main.content article .price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #f7b2c2;
+    margin: 10px 0;
+}
+main.content article .article-text p {
+    color: #666;
+    font-size: 14px;
+}
+aside.sidebar {
+    flex: 1;
+    background-color: #ffe0eb;
+    padding: 25px;
+    border-radius: 15px; 
+}
+aside.sidebar h4 {
+    font-size: 20px;
+    color: #c97b9c;
+    margin-bottom: 20px;
+}
+aside.sidebar ul {
+    list-style: none;
+}
+aside.sidebar ul li {
+    margin-bottom: 12px;
+}
+aside.sidebar ul li a {
+    color: #666;
+    text-decoration: none;
+    padding: 8px 12px;
+    display: block;
+    border-radius: 8px;
+}
+footer {
+    background-color: #d4a5c2;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 40px;
+    color: white;
+}
+footer h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: white;
+}
+footer p {
+    color: rgba(255,255,255,0.9);
+    margin: 5px 0;
+    line-height: 1.5;
+}
+.back-link {
+    background-color: #f7b2c2;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    display: inline-block;
+    margin: 20px;
+}
+
+

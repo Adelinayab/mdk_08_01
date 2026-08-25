@@ -1,0 +1,30 @@
+.ball{
+    background-color: aqua;
+    stroke: black;
+    height: 50px;
+    position: absolute;
+    width: 50px;
+}
+
+@keyframes ball{
+    0%{
+        left: 0;
+        
+    }
+    100% {
+        left: 600px;
+    }
+}
+.stage {
+    background: #eaeaed;
+    border-radius: 6px;
+    height: 150px;
+    position: relative;
+    min-width: 538px;
+}
+.stage:hover .ball {
+    animation-name: ball;
+    animation-duration: 2s;
+    animation-timing-function: ease;
+    animation-delay: .5s;
+}

@@ -1,0 +1,114 @@
+.line li {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px;
+    background: #a6ff00;
+}
+.links a {
+    width: 200px;
+    display: block;
+    background-color: #3737bc;
+    color: #FFFFFF;
+    text-align: left;
+    padding: 10px;
+    margin: 15px;
+    text-decoration: none; 
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.blocks div {
+    display: inline;
+    margin: 20px 20px; 
+    padding: 15px;
+    background: #da237f;
+}
+.blocks {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+.blocks .non {
+    display: none; 
+}
+.links-markers {
+    margin-top: 20px;
+    width: 200px;
+}
+.links-markers a {
+    display: list-item;
+    color: #fff;
+    padding: 10px 20px;
+    background-color: #000000;
+}
+.post1 .image {
+    width: 100px;
+    height: 100px;
+    background-image: url('img/weather-sun.jpg');
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 10px;
+    border: 2px dashed #ff0000;
+}
+.post2 .image {
+    width: 100px;
+    height: 100px;
+    background-image: url('img/weather-blizzard.jpg');
+    float: right;
+    margin-left: 20px;
+    margin-bottom: 10px;
+    border: 2px dashed #ff0000;
+}
+.post1, .post2 {
+    background-color: #930303;
+    color: #fff;
+    padding: 10px;
+    margin-top: 10px;
+}
+.container {
+    width: 50%;
+    margin: 10px 0;
+}
+.weather-item:first-child {
+    float: left;
+    width: 32%;
+    text-align: center;
+    padding: 1px;
+    box-sizing: border-box;
+    margin-right: 1%; 
+}
+.weather-item:nth-child(2) {
+    float: left;
+    width: 32%;
+    text-align: center;
+    padding: 1px;
+    box-sizing: border-box;
+    margin-right: 5px;
+}
+.weather-item:last-child {
+    float: right;
+    width: 32%;
+    text-align: center;
+    padding: 1px;
+    box-sizing: border-box;
+}
+.date {
+    background-color: #2e6aec;
+    color: white;
+    padding: 5px 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.weather-item img {
+    width: 100%; 
+    height: auto; 
+    max-width: 100px; 
+    max-height: 100px; 
+    margin-bottom: 5px;
+}
+.temp {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+
+
+

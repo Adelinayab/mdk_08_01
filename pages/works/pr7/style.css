@@ -1,0 +1,66 @@
+.p1{
+    text-align: center;
+}
+.p2{
+   text-indent: 90px; 
+}
+.p3{
+    line-height: 60px;   
+}
+.p4{
+    vertical-align: 90px;
+}
+.p5{
+    word-spacing: 30px;
+}
+.p6{
+    letter-spacing: 25px;
+}
+.p7{
+    white-space: pre-wrap;
+}
+.p8{
+    tab-size: normal;
+}
+.p9{
+    text-transform: uppercase;
+}
+.p10{
+    direction: rtl;
+}
+#p11{
+    color: blueviolet;
+}
+#p12{
+    unicode-bidi: normal;
+}
+#p13{
+    text-decoration: underline;
+}
+#p14::first-letter {
+    color: #a12d82;
+    text-decoration: underline;
+
+}
+#p15{
+    font-weight: bold;
+}
+#p16{
+    quotes: none;
+}
+#p17{
+    font-family: "Times New Roman", Georgia, Serif;
+}
+#p18{
+    font-style: italic;
+}
+#p19{
+    font-variant: small-caps;
+}
+#p20{
+    font-size: 20px;
+    color: rgb(239, 0, 184);
+}
+#p21{
+    font: italic bold 14px/1.5 Times, 'New Century Schoolbook', serif;
+}
